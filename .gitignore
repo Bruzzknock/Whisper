@@ -1,0 +1,8 @@
+venv/
+Outputs/
+Transcribe/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.venv
